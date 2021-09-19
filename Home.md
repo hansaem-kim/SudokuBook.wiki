@@ -1,8 +1,7 @@
 Welcome to the Sudoku-Friends wiki!
 
 ## Sudoku-Friends Design Documents
-* [MVP List](https://github.com/hansaem-kim/LinkU/wiki/MVP-List)
-* [Database Schema](https://github.com/hansaem-kim/LinkU/wiki/Database-Schema)
-* [Backend Routes](https://github.com/hansaem-kim/LinkU/wiki/Backend-Routes)
-* [Sample State](https://github.com/hansaem-kim/LinkU/wiki/Sample-State)
-* [Frontend Routes](https://github.com/hansaem-kim/LinkU/wiki/Frontend-Routes-and-Components)
+* [Background and Overview](https://github.com/hansaem-kim/Sudoku_Friends/wiki/Background-and-Overview)
+* [Functionality and MVP](https://github.com/hansaem-kim/Sudoku_Friends/wiki/Functionality-and-MVP)
+* [Technologies and Technical Challenges](https://github.com/hansaem-kim/Sudoku_Friends/wiki/Technologies-and-Technical-Challenges)
+* [Group Members and Work Breakdown](https://github.com/hansaem-kim/Sudoku_Friends/wiki/Group-Members-and-Work-Breakdown)
